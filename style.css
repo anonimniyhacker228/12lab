@@ -1,0 +1,70 @@
+body {
+    margin: 0;
+    padding: 30px;
+    font-family: Arial, sans-serif;
+    background: #f2f4f7;
+  }
+  
+  .card {
+    max-width: 440px;
+    margin: 30px auto;
+    padding: 24px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  }
+  
+  .input-group {
+    display: flex;
+    gap: 10px;
+  }
+  
+  input {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+  }
+  
+  button {
+    padding: 10px 15px;
+    border: 0;
+    border-radius: 5px;
+    background: #246b55;
+    color: white;
+    cursor: pointer;
+    font-size: 14px;
+  }
+  
+  button:hover {
+    background: #1d5645;
+  }
+  
+  #alertBox {
+    margin-top: 20px;
+    padding: 12px;
+    background: #eef2f5;
+    border-radius: 6px;
+    font-size: 14px;
+  }
+  
+  #alertBox.success {
+    background: #eaf5ef;
+    color: #1b5e20;
+  }
+  
+  #alertBox.error {
+    background: #fdecea;
+    color: #b71c1c;
+  }
+  
+  #taskList {
+    margin-top: 20px;
+    padding-left: 20px;
+  }
+  
+  #taskList li {
+    margin-bottom: 8px;
+  }
+  
